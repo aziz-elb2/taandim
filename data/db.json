@@ -1,0 +1,220 @@
+{
+  "activity": [
+    {
+      "id": "db69",
+      "icon": "🎶",
+      "title": "Quran",
+      "description": "Listen to quran\nRead Quran",
+      "duration": 20,
+      "isTime": true,
+      "isArchived": false
+    },
+    {
+      "id": "6c5b",
+      "icon": "✨",
+      "title": "Enjoy",
+      "description": "Enjoy with family\nEnjoy with friends\nEnjoy every time",
+      "duration": 30,
+      "isTime": true,
+      "isArchived": false
+    },
+    {
+      "id": "431d",
+      "icon": "F",
+      "title": "Filleafd",
+      "description": "fasdfsdf",
+      "reps": 12,
+      "isTime": false,
+      "isArchived": false
+    },
+    {
+      "id": "8054",
+      "icon": "a",
+      "title": "dfa",
+      "description": "fasdf",
+      "reps": 21,
+      "isTime": false,
+      "isArchived": false
+    }
+  ],
+  "reports": [
+    {
+      "id": "1",
+      "idActivity": "db69",
+      "idUser": 1,
+      "date": "2025-01-15",
+      "repeated": 1
+    },
+    {
+      "id": "2",
+      "idActivity": "db69",
+      "idUser": 1,
+      "date": "2025-01-16",
+      "repeated": 1
+    },
+    {
+      "id": "3",
+      "idActivity": "6c5b",
+      "idUser": 1,
+      "date": "2025-01-15",
+      "repeated": 1
+    },
+    {
+      "id": "4",
+      "idActivity": "431d",
+      "idUser": 1,
+      "date": "2025-01-15",
+      "repeated": 1
+    },
+    {
+      "id": "5",
+      "idActivity": "431d",
+      "idUser": 1,
+      "date": "2025-01-16",
+      "repeated": 1
+    },
+    {
+      "id": "6",
+      "idActivity": "431d",
+      "idUser": 1,
+      "date": "2025-01-17",
+      "repeated": -1
+    },
+    {
+      "id": "7",
+      "idActivity": "8054",
+      "idUser": 1,
+      "date": "2025-01-15",
+      "repeated": 1
+    },
+    {
+      "id": "8",
+      "idActivity": "8054",
+      "idUser": 1,
+      "date": "2025-01-16",
+      "repeated": 1
+    },
+    {
+      "id": "9",
+      "idActivity": "8054",
+      "idUser": 1,
+      "date": "2025-01-17",
+      "repeated": 1
+    },
+    {
+      "id": "10",
+      "idActivity": "db69",
+      "idUser": 1,
+      "date": "2025-01-17",
+      "repeated": 1
+    },
+    {
+      "id": "11",
+      "idActivity": "6c5b",
+      "idUser": 1,
+      "date": "2025-01-16",
+      "repeated": 1
+    },
+    {
+      "id": "12",
+      "idActivity": "6c5b",
+      "idUser": 1,
+      "date": "2025-01-17",
+      "repeated": -1
+    },
+    {
+      "id": "3861",
+      "idActivity": "431d",
+      "idUser": 1,
+      "date": "2025-08-07",
+      "repeated": 1
+    },
+    {
+      "id": "b739",
+      "idActivity": "431d",
+      "idUser": 1,
+      "date": "2025-08-07",
+      "repeated": 1
+    },
+    {
+      "id": "8dd1",
+      "idActivity": "431d",
+      "idUser": 1,
+      "date": "2025-08-07",
+      "repeated": 1
+    },
+    {
+      "id": "6f18",
+      "idActivity": "431d",
+      "idUser": 1,
+      "date": "2025-08-07",
+      "repeated": 1
+    },
+    {
+      "id": "2c83",
+      "idActivity": "431d",
+      "idUser": 1,
+      "date": "2025-08-07",
+      "repeated": 1
+    },
+    {
+      "id": "b3dc",
+      "idActivity": "431d",
+      "idUser": 1,
+      "date": "2025-08-07",
+      "repeated": 1
+    },
+    {
+      "id": "1f98",
+      "idActivity": "431d",
+      "idUser": 1,
+      "date": "2025-08-07",
+      "repeated": 1
+    },
+    {
+      "id": "4f5e",
+      "idActivity": "8054",
+      "idUser": 1,
+      "date": "2025-08-07",
+      "repeated": 1
+    },
+    {
+      "id": "c6e0",
+      "idActivity": "8054",
+      "idUser": 1,
+      "date": "2025-08-07",
+      "repeated": 1
+    },
+    {
+      "id": "4141",
+      "idActivity": "8054",
+      "idUser": 1,
+      "date": "2025-08-07",
+      "repeated": 1
+    },
+    {
+      "id": "bdac",
+      "idActivity": "8054",
+      "idUser": 1,
+      "date": "2025-08-07",
+      "repeated": -1
+    },
+    {
+      "id": "71fd",
+      "idActivity": "8054",
+      "idUser": 1,
+      "date": "2025-08-07",
+      "repeated": -1
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "aziz",
+      "lastname": "el abbassi",
+      "email": "azizelabbassi5@gmail.com",
+      "password": "passwd",
+      "points": 0
+    }
+  ]
+}
